@@ -11,3 +11,4 @@ This project was created for the Linux Final Project. It contains a bash script 
 1. Download the script.
 2. Run `chmod +x print_numbers.sh` to make it executable.
 3. Run `./print_numbers.sh`.
+# Linux-Project
